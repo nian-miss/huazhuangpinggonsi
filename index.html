@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>化妆品公司官网</title>
+    <!-- 引入CSS文件 -->
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/page.css">
+    <!-- 引入JavaScript文件 -->
+    <script src="js/common.js"></script>
+    <script src="js/form.js"></script>
+</head>
+<body>
+    <!-- 头部 -->
+    <header class="header">
+        <div class="container">
+            <div class="header-content">
+                <!-- LOGO -->
+                <div class="logo">
+                    <a href="index.html">
+                        <img src="img/logo.png" alt="化妆品公司LOGO">
+                    </a>
+                </div>
+                <!-- 导航栏 -->
+                <nav class="nav">
+                    <ul class="nav-list">
+                        <li class="nav-item active"><a href="index.html">首页</a></li>
+                        <li class="nav-item dropdown">
+                            <a href="#">公司简介</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="company_intro/chairman_speech.html">董事长致辞</a></li>
+                                <li><a href="company_intro/company_profile.html">公司介绍</a></li>
+                                <li><a href="company_intro/corporate_culture.html">企业文化</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a href="brand_intro.html">品牌介绍</a></li>
+                        <li class="nav-item dropdown">
+                            <a href="#">化妆知识</a>
+                            <ul class="dropdown-menu">
+                                <li><a href="makeup_knowledge/product_choose.html">化妆品选购</a></li>
+                                <li><a href="makeup_knowledge/tool_use.html">道具使用</a></li>
+                                <li><a href="makeup_knowledge/makeup_steps.html">妆容步骤</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item"><a href="agent_recruit.html">诚招代理</a></li>
+                        <li class="nav-item"><a href="customer_feedback.html">客户反馈</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <!-- 主体内容 -->
+    <main class="main">
+        <!-- 轮播图 -->
+        <section class="carousel">
+            <div class="carousel-container">
+                <div class="carousel-slides">
+                    <div class="carousel-slide active">
+                        <img src="img/banner/banner1.jpg" alt="轮播图1">
+                        <div class="carousel-text">
+                            <h2>新品上市</h2>
+                            <p>探索我们的全新护肤系列</p>
+                            <a href="brand_intro.html" class="btn">了解更多</a>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="img/banner/banner2.jpg" alt="轮播图2">
+                        <div class="carousel-text">
+                            <h2>自然之美</h2>
+                            <p>源自自然的护肤力量</p>
+                            <a href="brand_intro.html" class="btn">了解更多</a>
+                        </div>
+                    </div>
+                    <div class="carousel-slide">
+                        <img src="img/banner/banner3.jpg" alt="轮播图3">
+                        <div class="carousel-text">
+                            <h2>专业彩妆</h2>
+                            <p>打造完美妆容</p>
+                            <a href="brand_intro.html" class="btn">了解更多</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- 轮播控制按钮 -->
+                <div class="carousel-controls">
+                    <button class="carousel-prev">&lt;</button>
+                    <button class="carousel-next">&gt;</button>
+                </div>
+                <!-- 轮播指示器 -->
+                <div class="carousel-indicators">
+                    <span class="indicator active"></span>
+                    <span class="indicator"></span>
+                    <span class="indicator"></span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 品牌亮点 -->
+        <section class="highlights">
+            <div class="container">
+                <h2 class="section-title">品牌亮点</h2>
+                <div class="highlights-grid">
+                    <div class="highlight-item">
+                        <div class="highlight-icon">
+                            <img src="img/icon/natural.png" alt="天然成分">
+                        </div>
+                        <h3>天然成分</h3>
+                        <p>采用天然植物提取物，温和不刺激</p>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">
+                            <img src="img/icon/science.png" alt="科学配方">
+                        </div>
+                        <h3>科学配方</h3>
+                        <p>结合现代科技，研发高效护肤方案</p>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">
+                            <img src="img/icon/safety.png" alt="安全保障">
+                        </div>
+                        <h3>安全保障</h3>
+                        <p>经过严格测试，确保产品安全可靠</p>
+                    </div>
+                    <div class="highlight-item">
+                        <div class="highlight-icon">
+                            <img src="img/icon/customer.png" alt="客户至上">
+                        </div>
+                        <h3>客户至上</h3>
+                        <p>以客户需求为中心，提供优质服务</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 热门产品 -->
+        <section class="products">
+            <div class="container">
+                <h2 class="section-title">热门产品</h2>
+                <div class="products-grid">
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="img/product/skincare1.jpg" alt="护肤品1">
+                        </div>
+                        <div class="product-info">
+                            <h3>保湿精华液</h3>
+                            <p class="product-price">¥298.00</p>
+                            <p class="product-description">深层保湿，滋养肌肤</p>
+                            <a href="#" class="btn btn-small" onclick="showProductDetail('保湿精华液')">查看详情</a>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="img/product/skincare2.jpg" alt="护肤品2">
+                        </div>
+                        <div class="product-info">
+                            <h3>美白面霜</h3>
+                            <p class="product-price">¥328.00</p>
+                            <p class="product-description">提亮肤色，均匀美白</p>
+                            <a href="#" class="btn btn-small" onclick="showProductDetail('美白面霜')">查看详情</a>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="img/product/makeup1.jpg" alt="彩妆1">
+                        </div>
+                        <div class="product-info">
+                            <h3>粉底液</h3>
+                            <p class="product-price">¥198.00</p>
+                            <p class="product-description">轻薄透气，持久妆容</p>
+                            <a href="#" class="btn btn-small" onclick="showProductDetail('粉底液')">查看详情</a>
+                        </div>
+                    </div>
+                    <div class="product-item">
+                        <div class="product-image">
+                            <img src="img/product/makeup2.jpg" alt="彩妆2">
+                        </div>
+                        <div class="product-info">
+                            <h3>口红</h3>
+                            <p class="product-price">¥158.00</p>
+                            <p class="product-description">浓郁色彩，持久不脱色</p>
+                            <a href="#" class="btn btn-small" onclick="showProductDetail('口红')">查看详情</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="view-all">
+                    <a href="brand_intro.html" class="btn">查看全部产品</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- 企业动态 -->
+        <section class="news">
+            <div class="container">
+                <h2 class="section-title">企业动态</h2>
+                <div class="news-grid">
+                    <div class="news-item">
+                        <div class="news-image">
+                            <img src="img/banner/news1.jpg" alt="新闻1">
+                        </div>
+                        <div class="news-content">
+                            <h3>公司新产品发布会成功举办</h3>
+                            <p class="news-date">2024-03-15</p>
+                            <p class="news-description">3月15日，我公司在上海举办了年度新产品发布会，推出了一系列护肤和彩妆新品...</p>
+                            <a href="#" class="news-link">阅读更多</a>
+                        </div>
+                    </div>
+                    <div class="news-item">
+                        <div class="news-image">
+                            <img src="img/banner/news2.jpg" alt="新闻2">
+                        </div>
+                        <div class="news-content">
+                            <h3>公司荣获"年度最佳化妆品品牌"称号</h3>
+                            <p class="news-date">2024-03-10</p>
+                            <p class="news-description">在近日举办的化妆品行业评选中，我公司凭借优质的产品和服务，荣获"年度最佳化妆品品牌"称号...</p>
+                            <a href="#" class="news-link">阅读更多</a>
+                        </div>
+                    </div>
+                    <div class="news-item">
+                        <div class="news-image">
+                            <img src="img/banner/news3.jpg" alt="新闻3">
+                        </div>
+                        <div class="news-content">
+                            <h3>公司开启全国巡回美容讲座</h3>
+                            <p class="news-date">2024-03-05</p>
+                            <p class="news-description">为了普及美容知识，我公司将于3月至5月在全国各大城市举办巡回美容讲座...</p>
+                            <a href="#" class="news-link">阅读更多</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 客户评价 -->
+        <section class="testimonials">
+            <div class="container">
+                <h2 class="section-title">客户评价</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-item">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">"使用了这款保湿精华液后，我的皮肤变得更加水润光滑，非常喜欢！"</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <img src="img/icon/avatar1.png" alt="用户头像">
+                                </div>
+                                <div class="author-info">
+                                    <h4>李女士</h4>
+                                    <p>使用时间：6个月</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">"口红的颜色非常正，而且持久不脱色，已经推荐给了很多朋友！"</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <img src="img/icon/avatar2.png" alt="用户头像">
+                                </div>
+                                <div class="author-info">
+                                    <h4>张女士</h4>
+                                    <p>使用时间：3个月</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-item">
+                        <div class="testimonial-content">
+                            <p class="testimonial-text">"美白面霜的效果非常明显，使用一个月后肤色明显提亮了，会继续使用！"</p>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <img src="img/icon/avatar3.png" alt="用户头像">
+                                </div>
+                                <div class="author-info">
+                                    <h4>王女士</h4>
+                                    <p>使用时间：1个月</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 底部 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <!-- 公司信息 -->
+                <div class="footer-info">
+                    <h3>化妆品公司</h3>
+                    <p>地址：武汉东湖学院</p>
+                    <p>电话：15971880926</p>
+                    <p>邮箱：2929237253@qq.com</p>
+                </div>
+                <!-- 快速链接 -->
+                <div class="footer-links">
+                    <h3>快速链接</h3>
+                    <ul>
+                        <li><a href="index.html">首页</a></li>
+                        <li><a href="company_intro/company_profile.html">公司介绍</a></li>
+                        <li><a href="brand_intro.html">品牌介绍</a></li>
+                        <li><a href="agent_recruit.html">诚招代理</a></li>
+                        <li><a href="customer_feedback.html">客户反馈</a></li>
+                    </ul>
+                </div>
+                <!-- 社交媒体 -->
+                <div class="footer-social">
+                    <h3>关注我们</h3>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">
+                            <img src="img/icon/wechat.png" alt="微信">
+                        </a>
+                        <a href="#" class="social-icon">
+                            <img src="img/icon/weibo.png" alt="微博">
+                        </a>
+                        <a href="#" class="social-icon">
+                            <img src="img/icon/instagram.png" alt="Instagram">
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <!-- 版权信息 -->
+            <div class="footer-bottom">
+                <p>© 2024 化妆品公司 版权所有 | 设计：张邵武 学号：2024030311173</p>
+                <p>免责声明：本网站内容仅供参考，不构成任何投资建议</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- 回到顶部按钮 -->
+    <button id="top-btn" class="top-btn" title="回到顶部">↑</button>
+
+    <!-- 产品详情弹窗 -->
+    <div id="product-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="product-modal-content">
+                <!-- 产品详情将通过JavaScript动态加载 -->
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // 页面加载完成后初始化交互功能
+        document.addEventListener('DOMContentLoaded', function() {
+            // 初始化轮播图
+            initCarousel();
+            // 初始化回到顶部按钮
+            initTopButton();
+            // 初始化下拉菜单
+            initDropdownMenu();
+            // 初始化产品详情弹窗
+            initProductModal();
+        });
+    </script>
+</body>
+</html>
